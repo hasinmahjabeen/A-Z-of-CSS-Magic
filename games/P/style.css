@@ -1,0 +1,9 @@
+.game-main { width: min(720px, calc(100% - 40px)); margin: clamp(52px, 10vh, 100px) auto; }
+.back-link { color: #6f776f; text-decoration: none; font-size: .88rem; }
+.back-link:hover { color: #30312f; }
+.eyebrow { color: #73877d; font-size: .76rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.placeholder-card { padding: clamp(28px, 8vw, 60px); text-align: center; border: 1px solid #e9e4dc; border-radius: 24px; background: linear-gradient(145deg, #fffdfa, #f5f7f1); }
+.game-letter { display: block; color: #82988d; font-size: clamp(4rem, 14vw, 7rem); line-height: 1; font-weight: 650; letter-spacing: -.08em; }
+h1 { margin: 12px 0; font-size: clamp(2rem, 7vw, 3.2rem); letter-spacing: -.05em; }
+.coming-soon { display: inline-block; margin: 12px 0; padding: 8px 14px; border-radius: 999px; background: #e9f0e9; color: #526d5d; font-size: .85rem; font-weight: 650; }
+.game-description { margin: 8px 0 0; color: #77776f; }

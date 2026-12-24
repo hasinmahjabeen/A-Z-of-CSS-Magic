@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f4">
+  <title>Alphabet Connect — A–Z of CSS Magic</title>
+  <link rel="stylesheet" href="../../assets/css/common.css"><link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="wordmark" href="../../">A–Z <span>of CSS Magic</span></a><a class="back-link" href="../../">← All games</a></header>
+  <main class="game-main">
+    <div class="game-heading"><p class="eyebrow">A little game of focus</p><h1>Alphabet Connect</h1><p class="game-description">Catch each letter in order before it wanders away.</p></div>
+    <section class="color-discovery" aria-labelledby="color-title">
+      <div class="color-heading"><div><p class="eyebrow">A is for…</p><h2 id="color-title">Color discovery</h2></div><p class="color-current" id="color-current" aria-live="polite">A is for Apricot!</p></div>
+      <div class="color-palette" id="color-palette" role="group" aria-label="Choose an A color theme"></div>
+      <div class="color-info" aria-live="polite"><span class="info-letter" aria-hidden="true">A</span><div class="info-copy"><h3 id="color-name">Apricot</h3><p id="color-description">A warm, soft orange inspired by the fruit.</p></div><code id="color-hex">#F4B183</code></div>
+    </section>
+    <section class="game-panel" aria-label="Alphabet Connect game">
+      <div class="game-status"><div><span class="status-label">Find next</span><strong id="next-letter">A</strong></div><div><span class="status-label">Progress</span><strong id="progress-label">0 / 26</strong></div><div><span class="status-label">Time</span><strong id="timer">0:00</strong></div></div>
+      <div class="progress-track" role="progressbar" aria-label="Letters connected" aria-valuemin="0" aria-valuemax="26" aria-valuenow="0"><span id="progress-fill"></span></div>
+      <div class="board" id="board" aria-label="Letter board. Select A, then the next letter in the alphabet."><svg class="connections" id="connections" aria-hidden="true"><polyline id="connection-line"></polyline></svg><div class="letter-field" id="letter-field"></div></div>
+      <p class="game-hint" id="game-hint" aria-live="polite">Tap or click A to begin.</p>
+    </section>
+    <section class="completion" id="completion" hidden aria-labelledby="complete-title"><div class="completion-card"><span class="complete-mark" aria-hidden="true">✳</span><p class="eyebrow">Lovely work</p><h2 id="complete-title">You connected them all!</h2><p>You found every letter in <strong id="final-time">0:00</strong>.</p><button class="play-again" id="play-again" type="button">Play Again</button><a class="completion-back" href="../../">Back to All Games</a></div></section>
+  </main>
+  <footer class="site-footer">A playful place to take a break.</footer>
+</body>
+</html>
