@@ -61,3 +61,12 @@
 
 .collection { margin: 0 -18px; padding: 78px 18px 30px; border-radius: 24px; background: linear-gradient(180deg, rgba(245,242,235,.62), rgba(251,248,243,0)); }
 @media (max-width: 640px) { .collection { margin: 0 -10px; padding: 62px 10px 25px; } }
+
+/* Keep the game collection comfortably inset from the viewport edges. */
+.collection { margin-inline: 12px; padding-inline: 20px; }
+@media (max-width: 640px) { .collection { margin-inline: 8px; padding-inline: 12px; } }
+
+@media (max-width: 640px) { .about-section { padding-inline: 12px; } }
+
+.developer-credit { flex-basis: 100%; text-align: right; color: #929087; font-size: .72rem !important; }
+@media (max-width: 640px) { .developer-credit { text-align: left; } }
